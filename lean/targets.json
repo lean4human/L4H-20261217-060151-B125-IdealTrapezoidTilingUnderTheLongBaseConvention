@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-060151-B125-IdealTrapezoidTilingUnderTheLongBaseConvention",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "454bf7b5b4533a15301d3fe41102b6dd9a8eb82242c14575e270b626af760616",
+      "source": {
+        "revision": "55c95c92d3f33d849df084a5aa9ce389e018e772",
+        "path": "README.md",
+        "sha256": "60c0c23e40e7cfc0aa263433da28883d2aa1051b863740be2930030fc5792df6",
+        "authors": [
+          "Yan X Zhang"
+        ],
+        "locator": "Version 4, printed and PDF p. 13, Conjecture 5, read with the long-base definition in Section 2.2 on p. 3.",
+        "prior_credit": "Yan X Zhang posed Conjecture 5 and supplied the dissection in Figure 2 and the proof of Lemma 1. The same dissection gives eighty-three tiles for the tile with sides three, five and seven. Reading the dimensions from the diagram refutes the necessary direction under the long-base definitions of version 4."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $a,b,c$ satisfy the tile assumptions below. For every ideal trapezoid with short base $x>0$ and equal legs of length $\\ell>0$, set $y=x+\\ell$, the length of the long base. Zhang’s Conjecture 5, read with the definitions in Section 2.2 of version 4, asserts that the trapezoid can be tiled by finitely many congruent copies of the tile with sides $a,b,c$ if and only if\n$$x>c^2-a-b \\quad\\text{and}\\quad y=abk \\text{ for some } k\\in\\mathbb{Z}.$$\nThe inequality is over real lengths.\n\nFigure 2 on page 4 of version 4 labels the leg $AD$ with $ab$. The proof of Proposition 3 on page 5 also uses $y$ for the leg. The definition on page 3 assigns $y$ to the long base. Version 1 uses the leg convention in Section 2.2. Under that convention the divisibility test is $\\ell=abk$ for some integer $k$, a different condition on the same trapezoid.\n\nThe construction in Figure 2 and the proof of Lemma 1 on page 4 refute the necessary direction. Take $x=a^2+b^2$ and $\\ell=ab$, and put $E$ on $DC$ so that $DE=a^2$ and $EC=b^2$. The long base $AB$ has length $a^2+b^2+ab=c^2$. At $D$ and $C$ the interior angles are $120^\\circ$, so the cosine law gives $AE=ac$ and $BE=bc$. The segments $AE$ and $BE$ cut the trapezoid into $ADE$, $BCE$ and $ABE$, which have side lengths scaled from those of the tile by $a$, $b$ and $c$, respectively. A parallel grid subdivides a triangle scaled by a positive integer $m$ into $m^2$ congruent copies of the original tile. For $(a,b,c)=(3,5,7)$, this gives $9+25+49=83$ tiles, with short base $34$, legs $15$ and long base $49$. Since $c^2-a-b=41$, the short base fails the threshold under either convention. The long base $49$ also leaves a remainder of four when divided by $15$.",
+          "title": "Zhang’s Ideal Trapezoid Tiling Conjecture under the Long Base Convention",
+          "value": "The formalization fixes the long base in the divisibility test and keeps both directions of the conjecture. The counterexample from the source tests necessity for the exact closed trapezoid."
+        },
+        "zh": {
+          "statement": "设 $a,b,c$ 满足下列铺块假设。对任意短底长 $x>0$、两腰长度均为 $\\ell>0$ 的理想梯形，令 $y=x+\\ell$ 为长底的长度。按第 4 版第 2.2 节的定义，Zhang 的猜想 5 断言，该梯形能用有限块边长为 $a,b,c$ 的全等三角形铺满，当且仅当\n$$x>c^2-a-b \\quad\\text{且存在 } k\\in\\mathbb{Z} \\text{ 使 } y=abk.$$\n不等式在实数长度上比较。\n\n第 4 版第 4 页图 2 把 $ab$ 标在腰 $AD$ 上。第 5 页命题 3 的证明也用 $y$ 表示腰长。第 3 页的定义用 $y$ 表示长底。第 1 版第 2.2 节采用腰长约定。在这一约定下，整除条件改为存在整数 $k$ 使 $\\ell=abk$。同一个梯形对应的两项判据不同。\n\n第 4 页图 2 和引理 1 的证明给出的构造否证了必要性。取 $x=a^2+b^2$、$\\ell=ab$，在 $DC$ 上选取点 $E$，使 $DE=a^2$、$EC=b^2$。长底 $AB$ 的长度为 $a^2+b^2+ab=c^2$。$D$、$C$ 处的内角均为 $120^\\circ$，由余弦定理得 $AE=ac$、$BE=bc$。线段 $AE$ 和 $BE$ 将梯形分成 $ADE$、$BCE$、$ABE$ 三个三角形，其边长分别是铺块边长的 $a$ 倍、$b$ 倍和 $c$ 倍。将三边等分并作平行网格，可把放大为 $m$ 倍的三角形剖成 $m^2$ 块与原铺块全等的三角形。当 $(a,b,c)=(3,5,7)$ 时，得到 $9+25+49=83$ 块的铺砌，短底长 $34$，腰长 $15$，长底长 $49$。由于 $c^2-a-b=41$，两种约定下短底都未超过门槛。长底 $49$ 除以 $15$ 的余数为四。",
+          "title": "张氏理想梯形铺砌猜想的长底版本",
+          "value": "形式化把整除条件中的长度固定为长底，并保留猜想的充要两个方向。原文构造给出一个精确铺满闭梯形的反例，否证必要性。"
+        }
+      }
+    }
+  }
 }
